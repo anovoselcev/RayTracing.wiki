@@ -7,6 +7,6 @@
 7. Add `VCPKG_HOME\installed\x64-windows\bin` and `VCPKG_HOME\installed\x64-windows\debug\bin` to your PATH
 8. Download [Visual Studio Code](https://code.visualstudio.com/)
 9. Setup VScode extensions:
-* [C/C++ Microsoft Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack)
-* [CMake Intergration](https://marketplace.visualstudio.com/items?itemName=go2sh.cmake-integration-vscode)
-* [Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor)
+    * [C/C++ Microsoft Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack)
+    * [CMake Intergration](https://marketplace.visualstudio.com/items?itemName=go2sh.cmake-integration-vscode)
+    * [Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor)
