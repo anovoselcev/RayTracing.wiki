@@ -1,6 +1,6 @@
-1. Setup [cmake](https://cmake.org/download/)
-2. Setup [MSVC 17.x.x](https://visualstudio.microsoft.com/ru/vs/) with c++ support development.
-3. Setup latest Vulkan SDK and Vulkan runtime from [lunarg](https://vulkan.lunarg.com/)
+1. Download[cmake](https://cmake.org/download/)
+2. Download [MSVC 17.x.x](https://visualstudio.microsoft.com/ru/vs/) with c++ support development.
+3. Download latest Vulkan SDK and Vulkan runtime from [lunarg](https://vulkan.lunarg.com/)
 4. Setup [vcpkg](https://github.com/microsoft/vcpkg) following the [guide](https://github.com/microsoft/vcpkg#quick-start-windows)
 5. Install SDL2 for vulkan:`vcpkg.exe install sdl2[core,vulkan]:x64-windows`
 6. Install Eigen3: `vcpkg.exe install eigen3:x64-windows`
